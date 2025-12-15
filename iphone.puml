@@ -1,0 +1,27 @@
+@startuml
+
+interface ReprodutorMusical {
+  +tocar()
+  +pausar()
+  +selecionarMusica()
+}
+
+interface AparelhoTelefonico {
+  +ligar()
+  +atender()
+  +iniciarCorreioVoz()
+}
+
+interface NavegadorInternet {
+  +exibirPagina()
+  +adicionarNovaAba()
+  +atualizarPagina()
+}
+
+class iPhone
+
+iPhone ..|> ReprodutorMusical
+iPhone ..|> AparelhoTelefonico
+iPhone ..|> NavegadorInternet
+
+@enduml
